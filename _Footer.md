@@ -1,4 +1,10 @@
 # # Masting model 
+## ## Model
+__Model with two distribution : one poisson for the low state and one NB for the high state (masting)__
+      
+log_omega[1,t] = poisson_log_lpmf(y[t] | log_lambda + log(area[t]/ baseline_area))
+
+log_omega[2,t] = neg_binomial_2_log_lpmf(y[t] | log_alpha[f] + log(area[t]/ baseline_area), phi)
 
 ## ## Variables: 
 N = Number of observations
@@ -29,10 +35,7 @@ phi = overdispersion parameter for my Negative binomial (for the high state)
     Gamma[f][2,2] = theta2[f];
 * * log_omega = log-likelihood per year × state
     
-## ## Model
-__Model with two distribution : one poisson for the low state and one NB for the high state (masting)__
-      log_omega[1,t] = poisson_log_lpmf(y[t] | log_lambda + log(area[t]/ baseline_area));
-      log_omega[2,t] = neg_binomial_2_log_lpmf(y[t] | log_alpha[f] + log(area[t]/ baseline_area), phi)
+
 
 
 
