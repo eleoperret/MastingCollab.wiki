@@ -32,5 +32,5 @@ Naming:
 ## Other parameters
 
 * Rho: is defined per species and is the probability of starting in a state 
-* Phi: is the overdispersion parameter and is specific to species. 
+* Phi: is the overdispersion parameter and is specific to species and state
 
