@@ -1,5 +1,19 @@
 # # Masting model 
-## ## Model
+
+Research Questions and Hypotheses
+1) Do species exhibit interspecific synchrony in seed production at Mount Rainier National Park?
+Hypothesis: Preliminary results suggest interspecific synchrony among several species.
+Approach: For each site, calculating yearly means seed production per species. Quantify synchrony using the variance ratio (Loreau & de Mazancourt) applied to species-level time series. Compare observed synchrony against null expectations?
+2) Is seed production synchronized within species (intraspecific synchrony) across sites at Mount Rainier?
+Approach: For each species, compare annual seed production across sites. Apply the variance ratio to multisite time series for that single species. Compare synchrony levels between species to see which species show tighter intraspecific coupling.
+3) Is total resource availability (g/m²) temporally synchronized from the perspective of seed predators?
+Note: Synchrony in total resource availability may drive predator responses and link to the seed predator satiation hypothesis.
+Approach: Define a metric for resource availability (e.g., annual total seed fall per m² or a nutritional index if species differ strongly in energetic value). Identify years of low vs. high total availability (resource pulses). Explore how these pulses might relate conceptually to chapters 2 and 3 (predation and predator satiation), without going too far analytically yet.
+4) (Potential) How does interspecific synchrony vary along the elevational gradient?
+Approach: Estimate interspecific variance ratios separately for each elevation band (site). Examine whether synchrony strengthens or weakens with elevation. 
+
+
+## ## Model (to modify)
 __Model with two distribution : one poisson for the low state and one NB for the high state (masting)__
       
 log_omega[1,t] = poisson_log_lpmf(y[t] | log_lambda + log(area[t]/ baseline_area))
