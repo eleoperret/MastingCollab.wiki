@@ -13,7 +13,7 @@ Approach: Define a metric for resource availability (e.g., annual total seed fal
 Approach: Estimate interspecific variance ratios separately for each elevation band (site). Examine whether synchrony strengthens or weakens with elevation. 
 
 
-## ## Model (to modify)
+## ## Model parameters (to modify)
 __Model with two distribution : one poisson for the low state and one NB for the high state (masting)__
       
 log_omega[1,t] = poisson_log_lpmf(y[t] | log_lambda + log(area[t]/ baseline_area))
